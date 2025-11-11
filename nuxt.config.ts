@@ -42,6 +42,7 @@ export default defineNuxtConfig({
         "Netlify-CDN-Cache-Control": "public, max-age=15, durable",
       },
     },
+    
     "/csr": {
       ssr: false,
     },
